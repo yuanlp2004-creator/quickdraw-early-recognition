@@ -1,0 +1,26 @@
+{
+  "word": "dog",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/dog.ndjson",
+  "generation": "1495085565732242",
+  "source_bytes": 714438185,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    64567625,
+    129135251,
+    193702876,
+    258270502,
+    322838127,
+    387405753,
+    451973378,
+    516541004,
+    581108629,
+    645676255,
+    710243881
+  ],
+  "candidate_records": 10694,
+  "recognized_valid_keys": 10109,
+  "selected": 400,
+  "initial_sha256": "3e4466ec4eb8af6383de7f5a2539bef29b8c7319e2df24a94abba9b2f98c395a",
+  "sha256": "e5f7f3d97679ca2ae29dde92d6c214fdc774b8a9670b22c538b3ff7587493bbf"
+}

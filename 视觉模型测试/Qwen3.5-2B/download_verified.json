@@ -1,0 +1,8 @@
+{
+  "repository": "Qwen/Qwen3.5-2B",
+  "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "mirror": "https://hf-mirror.com",
+  "checkpoint": "model.safetensors-00001-of-00001.safetensors",
+  "size": 4548221488,
+  "sha256": "aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1"
+}

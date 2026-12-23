@@ -1,0 +1,25 @@
+{
+  "word": "cat",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/cat.ndjson",
+  "generation": "1495085550198891",
+  "source_bytes": 521081210,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    46989718,
+    93979437,
+    140969156,
+    187958874,
+    234948593,
+    281938312,
+    328928031,
+    375917749,
+    422907468,
+    469897187,
+    516886906
+  ],
+  "candidate_records": 11925,
+  "recognized_valid_keys": 10011,
+  "selected": 3000,
+  "sha256": "413f4cc9c1c3c671694e3925db624b8a3e025e09e77304a7363e051589f115ab"
+}

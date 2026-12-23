@@ -1,0 +1,29 @@
+{
+  "word": "bird",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/bird.ndjson",
+  "generation": "1495085550610572",
+  "source_bytes": 523158112,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    47178528,
+    94357056,
+    141535584,
+    188714112,
+    235892640,
+    283071168,
+    330249696,
+    377428224,
+    424606752,
+    471785280,
+    518963808
+  ],
+  "candidate_records": 12886,
+  "recognized_valid_keys": 10828,
+  "excluded_files": {
+    "bird.ndjson": "955134f87ee731297c7f143b510be76792885b71dcf105a99325b9973619ad6c",
+    "followup-bird.ndjson": "75efac56b0add3e0525c0ed9bb6c5620c9ea65ff89e2abc3f103cc8f9804479b"
+  },
+  "selected": 2000,
+  "sha256": "1eda30db15485a76632df72b5061a0fe5ae1218014b3cfa063c91d461c113f61"
+}

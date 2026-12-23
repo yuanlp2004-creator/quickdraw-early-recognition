@@ -1,0 +1,26 @@
+{
+  "word": "bear",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/bear.ndjson",
+  "generation": "1495085549635212",
+  "source_bytes": 576246186,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    52004716,
+    104009433,
+    156014149,
+    208018866,
+    260023582,
+    312028299,
+    364033015,
+    416037732,
+    468042448,
+    520047165,
+    572051882
+  ],
+  "candidate_records": 11664,
+  "recognized_valid_keys": 11038,
+  "selected": 400,
+  "initial_sha256": "c9527716e9bd90a30ca404043d46e57e6df3910ad33704bbc42470a8a351f597",
+  "sha256": "5897b8550c46e52aebd901aecd62e6a9043dc1901096a1ec505d07b4ceafdfea"
+}

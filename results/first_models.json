@@ -1,0 +1,31 @@
+{
+  "weights": {
+    "scale_wide-101": "1439089ae9ddb6a31a80272aa969e76b00286d990b829010aac68930cc507bcf",
+    "scale_wide-202": "b44ed663a54e324c6747b8c1a2e6c0e987a008c4eba4b2bfdc8286d078c5fe00",
+    "scale_wide-303": "9589718895ed45fa36764a4e48a7d0fe3582b3b928f760c6e3ed031aa0858241",
+    "vit_matched-101": "d2628e12e70a0bc2d1867a24921cb65105cbec7dd9d1e86a67e6fa3ca4f6831b",
+    "vit_matched-202": "c97c7f600b2dc8edd6ac20399bf31a398052508ca49f1e447a8260629123f224",
+    "vit_matched-303": "a456e47c0e6bfb7f0450f1d76ef1065ec6842bfdefd26e559e7a8b89a0b771ff",
+    "vit_tiny-101": "7d24c4981d7a8769107007f93eb312ae6fa8c5da40876899eab3813a9c7dec93"
+  },
+  "first_sha256": "89a925b35f84373286eec2784e7bd162c9ba4f5a6fa74038be7ca47f00bb8aea",
+  "sha256": "d756e9537fd50549a23ce60482034cc06dbdc95041aea27bbe76a3087e8a4ecf",
+  "latency": {
+    "scale_wide": {
+      "n": 80,
+      "median_ms": 1.8414499936625361,
+      "p90_ms": 2.310980000765995
+    },
+    "vit_matched": {
+      "n": 80,
+      "median_ms": 2.3576500097988173,
+      "p90_ms": 3.0168200057232752
+    },
+    "vit_tiny": {
+      "n": 80,
+      "median_ms": 5.858849996002391,
+      "p90_ms": 6.817100010812283
+    }
+  },
+  "device": "cuda"
+}

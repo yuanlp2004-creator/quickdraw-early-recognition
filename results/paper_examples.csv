@@ -1,0 +1,4 @@
+﻿category,key_id,class,length,fixed_stroke,fixed_prediction,fixed_confidence,uniform_stroke,uniform_prediction,uniform_confidence,adaptive_stroke,adaptive_prediction,adaptive_confidence
+均正确，分段更早,4705865955278848,bird,10,5,bird,0.7722786857290058,8,bird,0.811525980597588,5,bird,0.7722786857290058
+分段正确，统一误答,5440236286902272,crab,5,5,crab,0.9996767027853072,1,cat,0.7945730917062385,5,crab,0.9996767027853072
+统一正确，分段误答,4822402791899136,bird,8,5,cat,0.7741084264328091,8,bird,0.990431916718718,5,cat,0.7741084264328091

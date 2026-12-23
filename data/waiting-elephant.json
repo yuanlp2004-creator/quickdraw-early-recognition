@@ -1,0 +1,29 @@
+{
+  "word": "elephant",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/elephant.ndjson",
+  "generation": "1495085591248131",
+  "source_bytes": 751651663,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    67950669,
+    135901338,
+    203852007,
+    271802676,
+    339753345,
+    407704014,
+    475654683,
+    543605352,
+    611556021,
+    679506690,
+    747457359
+  ],
+  "candidate_records": 8525,
+  "recognized_valid_keys": 7068,
+  "excluded_files": {
+    "elephant.ndjson": "e2a3ee3f7f655d747bedaa7df0426eda22b92a904724d01058a59b53ebf3d208",
+    "followup-elephant.ndjson": "45b91df029db6ae6d622866a0cb58a68787f031470a7c430bd9add64a67a1ef3"
+  },
+  "selected": 2000,
+  "sha256": "0af1f9571885b455ea9799172d9ee5861e5a4e21f3a0b580933500f16d84c408"
+}

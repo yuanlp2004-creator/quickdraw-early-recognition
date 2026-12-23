@@ -1,0 +1,9 @@
+{
+  "inputs": {
+    "weights": "d2628e12e70a0bc2d1867a24921cb65105cbec7dd9d1e86a67e6fa3ca4f6831b",
+    "splits": {
+      "final_test": "4c54356437aaa54a59f035dc61ff76c248d1cbaeb039052bfc3c78934cbde771"
+    }
+  },
+  "sha256": "ff9a969ebc24729674773b0f8266f9228116db5c8b0d639ca7e3141cde90f726"
+}

@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "weights": "c97c7f600b2dc8edd6ac20399bf31a398052508ca49f1e447a8260629123f224",
+    "splits": {
+      "value_fit": "d9dd9c58dcfd4467471e188d6109175c4a7859be38aaf62f32571f9baa6250f3",
+      "value_val": "6050e1467761384abf75e8d24552730cb5826c9445982161c0e1b8f6f8c7d08a"
+    }
+  },
+  "sha256": "ea4346c50d29bdf66d212c79d6adabecd7ee3992e327148790bd1b2e793aae0e"
+}

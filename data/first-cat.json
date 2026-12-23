@@ -1,0 +1,25 @@
+{
+  "word": "cat",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/cat.ndjson",
+  "generation": "1495085550198891",
+  "source_bytes": 521081210,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    103377381,
+    206754762,
+    310132143,
+    413509524,
+    516886906
+  ],
+  "candidate_records": 5934,
+  "recognized_valid_keys": 5009,
+  "selected": 600,
+  "excluded_files": {
+    "cat.ndjson": "413f4cc9c1c3c671694e3925db624b8a3e025e09e77304a7363e051589f115ab",
+    "followup-cat.ndjson": "a76502502566c557b88a6e668af8c39a5eeca388a3409178356b80e56212084d",
+    "waiting-cat.ndjson": "0f082cdea87ba1d00ac01331dfd7f3bc36c665ca3239719d5bcdb7487bcd9e5b",
+    "scale-cat.ndjson": "ee21af2fb8de4cd0d38490fcf0cdeb92209ffa56105ec7aecf4822e819f17d45"
+  },
+  "sha256": "376b2024dfe28be04f80a131691d54d99862e1ba3845a48607c74f5639f38910"
+}

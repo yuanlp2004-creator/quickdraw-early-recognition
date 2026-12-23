@@ -1,0 +1,14 @@
+{
+  "weights": "9389ad373c5b4b97ab0b152584038f501771682b2e9c1cfd8a20ed08f3873d8b",
+  "data": {
+    "scale_train": "2437969e7a76b244094ee48a83bed3c5d45e88e63cc6ac49f5700b944a8a9e97",
+    "scale_model_val": "8c1f35c489cc1f24d88d1a99e9f779d216dfab1ee1e638e6c9e7ffa4409c96f8",
+    "final_test": "4c54356437aaa54a59f035dc61ff76c248d1cbaeb039052bfc3c78934cbde771",
+    "value_fit": "d9dd9c58dcfd4467471e188d6109175c4a7859be38aaf62f32571f9baa6250f3",
+    "value_val": "6050e1467761384abf75e8d24552730cb5826c9445982161c0e1b8f6f8c7d08a",
+    "value_test": "b632f0801ccdcbcca8693df349c1a42b440aaf1613a8fd5dd1530fba5d27f84f"
+  },
+  "model_code": 1,
+  "resolution": 224,
+  "batch_size": 8
+}

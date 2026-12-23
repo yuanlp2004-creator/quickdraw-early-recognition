@@ -1,0 +1,26 @@
+{
+  "word": "fish",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/fish.ndjson",
+  "generation": "1495085516832741",
+  "source_bytes": 380996059,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    34254705,
+    68509410,
+    102764115,
+    137018820,
+    171273525,
+    205528230,
+    239782935,
+    274037640,
+    308292345,
+    342547050,
+    376801755
+  ],
+  "candidate_records": 17584,
+  "recognized_valid_keys": 16591,
+  "selected": 400,
+  "initial_sha256": "8f42ce73a8f0d10f28e745551c89a2eea6030f282e291775c42fa010161cb9b6",
+  "sha256": "6abc5fdbe7b1075dd71966510320d17feee2da7a81a7aa32eb065c1334e65c6d"
+}

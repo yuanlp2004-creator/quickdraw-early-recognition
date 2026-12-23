@@ -1,0 +1,25 @@
+{
+  "word": "panda",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/panda.ndjson",
+  "generation": "1495085657397285",
+  "source_bytes": 638302059,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    126821551,
+    253643102,
+    380464653,
+    507286204,
+    634107755
+  ],
+  "candidate_records": 4437,
+  "recognized_valid_keys": 3734,
+  "selected": 600,
+  "excluded_files": {
+    "panda.ndjson": "ce2022bbcac95e17d8eb7201f5cd63d332ed8f13ea90605da8ea0218a587621c",
+    "followup-panda.ndjson": "8f2a4898637957260544e18d36d7289977b3715521f09908e1785f4da58c5260",
+    "waiting-panda.ndjson": "314683131048e257bfb7da514bb26f5ac67f69ee6a05b22538b482f6665b3f36",
+    "scale-panda.ndjson": "93ad7d137291de940a47a8f7c970245aca7a02a02e59ff2e5403ebfa82bbfd9f"
+  },
+  "sha256": "88943d39f1ade4310d68eb484a723aa45b5aae96953a63f27a4aaeed6fbc8aaa"
+}

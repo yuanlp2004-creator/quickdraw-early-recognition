@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Preserve original checksums of the sample manifests, predictions and evaluation logs.
+/data/** -text
+/results/** -text
+*.json -text
+*.npz binary

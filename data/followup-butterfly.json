@@ -1,0 +1,26 @@
+{
+  "word": "butterfly",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/butterfly.ndjson",
+  "generation": "1495085547144092",
+  "source_bytes": 504784434,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    45508193,
+    91016387,
+    136524580,
+    182032774,
+    227540968,
+    273049161,
+    318557355,
+    364065549,
+    409573742,
+    455081936,
+    500590130
+  ],
+  "candidate_records": 11773,
+  "recognized_valid_keys": 11432,
+  "selected": 400,
+  "initial_sha256": "dbc3ad39f827deabd53fa567cb3b5acae67ffa682cc2795dab5ac6cd3bc241a9",
+  "sha256": "b186d7e52fee7fe5103eaf08c2043ce4f9973ee33a1366951ffad309cfadfb76"
+}

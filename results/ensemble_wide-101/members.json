@@ -1,0 +1,8 @@
+{
+  "source_sha256": {
+    "scale_wide-101": "054edd4a0f15c7856608a9c3929ec896beee6a9f9cc2d4743714bd625df0f054",
+    "scale_wide-202": "37b9abee820692f58ce8518567f9f7c595a6de184f6a1a4923b6a94ab43a4373",
+    "scale_wide-303": "6745f04941c7cfc10d92995153f847e8ad41100d56deb54022c34b6336bdd40a"
+  },
+  "ensemble_sha256": "4c3f0f5a6afb406ad5739a051c9fd5e5c464bb0f8acaf759715a72b52aac9b83"
+}

@@ -1,0 +1,25 @@
+{
+  "word": "fish",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/fish.ndjson",
+  "generation": "1495085516832741",
+  "source_bytes": 380996059,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    75360351,
+    150720702,
+    226081053,
+    301441404,
+    376801755
+  ],
+  "candidate_records": 8877,
+  "recognized_valid_keys": 8355,
+  "selected": 600,
+  "excluded_files": {
+    "fish.ndjson": "8f42ce73a8f0d10f28e745551c89a2eea6030f282e291775c42fa010161cb9b6",
+    "followup-fish.ndjson": "6abc5fdbe7b1075dd71966510320d17feee2da7a81a7aa32eb065c1334e65c6d",
+    "waiting-fish.ndjson": "4a870475069346b70653748cca8f7a6f6a4c65694475e92a5e673a3b0931ef5a",
+    "scale-fish.ndjson": "e67e5366f69a17358018f6db27f0c923f2b96271a223e16dd78a2d8a2e7726c4"
+  },
+  "sha256": "11f14866c1eba0f4da43485e2d291ffc64daace3fb9dc68f35987ef1e0485809"
+}

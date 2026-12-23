@@ -1,0 +1,60 @@
+{
+  "config": {
+    "seed": 101,
+    "model": "Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "precision": "FP16 backbone, FP32 LoRA and classifier",
+    "classes": [
+      "bear",
+      "bird",
+      "butterfly",
+      "cat",
+      "crab",
+      "dog",
+      "elephant",
+      "fish",
+      "panda",
+      "rabbit"
+    ],
+    "batch_size": 2,
+    "input_side": 224,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "peak_learning_rate": 0.0002,
+    "final_learning_rate": 2e-05,
+    "max_warmup_steps": 200,
+    "optimizer": "fused AdamW",
+    "clip_norm": 1.0,
+    "sampling": "class-balanced desired prefix 1–8, capped by drawing length",
+    "data_sha256": {
+      "scale_train": "2437969e7a76b244094ee48a83bed3c5d45e88e63cc6ac49f5700b944a8a9e97",
+      "scale_model_val": "8c1f35c489cc1f24d88d1a99e9f779d216dfab1ee1e638e6c9e7ffa4409c96f8",
+      "final_test": "4c54356437aaa54a59f035dc61ff76c248d1cbaeb039052bfc3c78934cbde771"
+    },
+    "sample_count": null,
+    "version": 1
+  },
+  "samples": 80000,
+  "steps": 40000,
+  "train_loss": 0.9584695253138623,
+  "train_accuracy": 0.7303375,
+  "sampled_validation": {
+    "samples": 200,
+    "accuracy": 0.82,
+    "loss": 0.6430005048868361
+  },
+  "overflow_retries": 19,
+  "train_seconds": 11140.157349900022,
+  "view_sha256": "f0fcd1c7f1ff2906f12019a3939cb70d54de465449487d8d353a4b79b9c27aff",
+  "prefix_counts": [
+    13745,
+    13224,
+    13523,
+    12050,
+    10516,
+    7897,
+    5555,
+    3490
+  ],
+  "weights_sha256": "9389ad373c5b4b97ab0b152584038f501771682b2e9c1cfd8a20ed08f3873d8b"
+}

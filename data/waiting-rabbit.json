@@ -1,0 +1,29 @@
+{
+  "word": "rabbit",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/rabbit.ndjson",
+  "generation": "1495085698370947",
+  "source_bytes": 718623273,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    64948088,
+    129896176,
+    194844264,
+    259792352,
+    324740440,
+    389688528,
+    454636616,
+    519584704,
+    584532792,
+    649480880,
+    714428969
+  ],
+  "candidate_records": 10832,
+  "recognized_valid_keys": 9298,
+  "excluded_files": {
+    "rabbit.ndjson": "06ca22d10b587dc982c8adb39a520cd4197df291b4faec05959fdef8e2f48d55",
+    "followup-rabbit.ndjson": "bf85054327eab6ed7f207394b79975df8dd44f4fc4676aa9d2e8ade31b4426b2"
+  },
+  "selected": 2000,
+  "sha256": "d689b71c088fb397ba3883df304330c5cc8519ac4eddb167ff6ed6824a1e34cd"
+}

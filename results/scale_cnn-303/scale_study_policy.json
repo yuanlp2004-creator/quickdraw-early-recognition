@@ -1,0 +1,88 @@
+{
+  "config": {
+    "method": "waiting-v1",
+    "predictions": "55c8493c25e756a0f10d77d4100b962c1615322e985dd16708c9a6611fe426de",
+    "sklearn": "1.8.0",
+    "python": "3.11.9",
+    "regressor": {
+      "max_iter": 125,
+      "max_leaf_nodes": 19,
+      "min_samples_leaf": 95,
+      "learning_rate": 0.055,
+      "l2_regularization": 5.0,
+      "early_stopping": false,
+      "random_state": 7801
+    },
+    "budgets": [
+      15,
+      18,
+      21
+    ]
+  },
+  "selections": {
+    "15": {
+      "uniform": 0.8,
+      "validation_limit": 0.15,
+      "feasible_at_budget": true,
+      "adaptive": [
+        0.84,
+        0.86,
+        0.7,
+        0.44
+      ],
+      "current_risk": [
+        0.74,
+        0.7,
+        0.74,
+        0.4
+      ],
+      "waiting_value": {
+        "cost": 0.05,
+        "band": 0.0
+      }
+    },
+    "18": {
+      "uniform": 0.66,
+      "validation_limit": 0.1785,
+      "feasible_at_budget": true,
+      "adaptive": [
+        0.76,
+        0.82,
+        0.44,
+        0.66
+      ],
+      "current_risk": [
+        0.78,
+        0.76,
+        0.44,
+        0.1
+      ],
+      "waiting_value": {
+        "cost": 0.08,
+        "band": 0.0125
+      }
+    },
+    "21": {
+      "uniform": 0.58,
+      "validation_limit": 0.206,
+      "feasible_at_budget": true,
+      "adaptive": [
+        0.8,
+        0.48,
+        0.44,
+        0.1
+      ],
+      "current_risk": [
+        0.74,
+        0.54,
+        0.34,
+        0.1
+      ],
+      "waiting_value": {
+        "cost": 0.095,
+        "band": 0.0
+      }
+    }
+  },
+  "model_sha256": "aae43d37edf382bf27ae3570d5a92bf1e8d18c04292706f6f75ae1f2567603c4"
+}

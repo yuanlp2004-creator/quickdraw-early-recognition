@@ -1,0 +1,257 @@
+{
+  "sources": [
+    {
+      "word": "bear",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/bear.ndjson",
+      "generation": "1495085549635212",
+      "source_bytes": 576246186,
+      "window_bytes": 4194304,
+      "window_starts": [
+        0,
+        114410376,
+        228820752,
+        343231129,
+        457641505,
+        572051882
+      ],
+      "candidate_records": 5871,
+      "recognized_valid_keys": 5569,
+      "selected": 600,
+      "excluded_files": {
+        "bear.ndjson": "c9527716e9bd90a30ca404043d46e57e6df3910ad33704bbc42470a8a351f597",
+        "followup-bear.ndjson": "5897b8550c46e52aebd901aecd62e6a9043dc1901096a1ec505d07b4ceafdfea",
+        "waiting-bear.ndjson": "4f9f3a07c545a0b4bb89e6dcfc16bbf805d81711453b863a13b75781f1cb497c",
+        "scale-bear.ndjson": "3e3d6e25c9ddf333370a446ea118c53a28362dda86e7f982eeb62d3094c2146f"
+      },
+      "sha256": "e62a0517f8c9b6c8615d926caa71588f28ba9600eac60b16490ffde834467e3b"
+    },
+    {
+      "word": "bird",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/bird.ndjson",
+      "generation": "1495085550610572",
+      "source_bytes": 523158112,
+      "window_bytes": 4194304,
+      "window_starts": [
+        0,
+        103792761,
+        207585523,
+        311378284,
+        415171046,
+        518963808
+      ],
+      "candidate_records": 6365,
+      "recognized_valid_keys": 5300,
+      "selected": 600,
+      "excluded_files": {
+        "bird.ndjson": "955134f87ee731297c7f143b510be76792885b71dcf105a99325b9973619ad6c",
+        "followup-bird.ndjson": "75efac56b0add3e0525c0ed9bb6c5620c9ea65ff89e2abc3f103cc8f9804479b",
+        "waiting-bird.ndjson": "1eda30db15485a76632df72b5061a0fe5ae1218014b3cfa063c91d461c113f61",
+        "scale-bird.ndjson": "70667fcca936079c8c929f1d4545f6a6e947adf5e70f7460a57c19cf1ac03912"
+      },
+      "sha256": "7d0fe9cd4ebe403a6cf1070d6157921fa46cc7a69603c50eeeaf5c8de59a4477"
+    },
+    {
+      "word": "butterfly",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/butterfly.ndjson",
+      "generation": "1495085547144092",
+      "source_bytes": 504784434,
+      "window_bytes": 4194304,
+      "window_starts": [
+        0,
+        100118026,
+        200236052,
+        300354078,
+        400472104,
+        500590130
+      ],
+      "candidate_records": 5913,
+      "recognized_valid_keys": 5753,
+      "selected": 600,
+      "excluded_files": {
+        "butterfly.ndjson": "dbc3ad39f827deabd53fa567cb3b5acae67ffa682cc2795dab5ac6cd3bc241a9",
+        "followup-butterfly.ndjson": "b186d7e52fee7fe5103eaf08c2043ce4f9973ee33a1366951ffad309cfadfb76",
+        "waiting-butterfly.ndjson": "c270a932f3d730131df8361d962a2d6f29327b8650cd58c763ca1b6f3692e9cc",
+        "scale-butterfly.ndjson": "a7a536a0a9f43c2fb91959e19a547ae33498d5e8e8bf313880ec219d539f6f14"
+      },
+      "sha256": "22c6fb73a92e54971fc7c1142abcc916cc33298dd4449cb4ffdb0edc97f59fe1"
+    },
+    {
+      "word": "cat",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/cat.ndjson",
+      "generation": "1495085550198891",
+      "source_bytes": 521081210,
+      "window_bytes": 4194304,
+      "window_starts": [
+        0,
+        103377381,
+        206754762,
+        310132143,
+        413509524,
+        516886906
+      ],
+      "candidate_records": 5934,
+      "recognized_valid_keys": 5009,
+      "selected": 600,
+      "excluded_files": {
+        "cat.ndjson": "413f4cc9c1c3c671694e3925db624b8a3e025e09e77304a7363e051589f115ab",
+        "followup-cat.ndjson": "a76502502566c557b88a6e668af8c39a5eeca388a3409178356b80e56212084d",
+        "waiting-cat.ndjson": "0f082cdea87ba1d00ac01331dfd7f3bc36c665ca3239719d5bcdb7487bcd9e5b",
+        "scale-cat.ndjson": "ee21af2fb8de4cd0d38490fcf0cdeb92209ffa56105ec7aecf4822e819f17d45"
+      },
+      "sha256": "376b2024dfe28be04f80a131691d54d99862e1ba3845a48607c74f5639f38910"
+    },
+    {
+      "word": "crab",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/crab.ndjson",
+      "generation": "1495085573906252",
+      "source_bytes": 658830500,
+      "window_bytes": 4194304,
+      "window_starts": [
+        0,
+        130927239,
+        261854478,
+        392781717,
+        523708956,
+        654636196
+      ],
+      "candidate_records": 4818,
+      "recognized_valid_keys": 4057,
+      "selected": 600,
+      "excluded_files": {
+        "crab.ndjson": "d8dfe62507333cecc84c94294eeafd3b69fd1bad4ed01aac7bdef7097aeea322",
+        "followup-crab.ndjson": "b276a5594486c613d7e76e7250d7cc04dae3f2364dd370bc9a8ed6c6713a94a9",
+        "waiting-crab.ndjson": "05280c86cb603e7dc04630e0c269d59c6e8fcf0cf203f0ef183ed1402ff00268",
+        "scale-crab.ndjson": "db472af26f6d12dd5eeedc53041ce594982a48d16115bc552845b0f53cee48d5"
+      },
+      "sha256": "eac5a04e5fafbf5ded7a4219f8dae6894f3875424391c077238e1486bfe01721"
+    },
+    {
+      "word": "dog",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/dog.ndjson",
+      "generation": "1495085565732242",
+      "source_bytes": 714438185,
+      "window_bytes": 4194304,
+      "window_starts": [
+        0,
+        142048776,
+        284097552,
+        426146328,
+        568195104,
+        710243881
+      ],
+      "candidate_records": 5388,
+      "recognized_valid_keys": 5070,
+      "selected": 600,
+      "excluded_files": {
+        "dog.ndjson": "3e4466ec4eb8af6383de7f5a2539bef29b8c7319e2df24a94abba9b2f98c395a",
+        "followup-dog.ndjson": "e5f7f3d97679ca2ae29dde92d6c214fdc774b8a9670b22c538b3ff7587493bbf",
+        "waiting-dog.ndjson": "f0b773ea985a4ebce97d010c114d056bd856495f559e50a5c604423d043c12ba",
+        "scale-dog.ndjson": "7bf28baaa9ce6238de5d57988bd998014f8b9882a20cbde4a079957a09050a2c"
+      },
+      "sha256": "3faa9e371400b01206cd0d82132e82fa7c3946d3db172d19423781e92e490ebd"
+    },
+    {
+      "word": "elephant",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/elephant.ndjson",
+      "generation": "1495085591248131",
+      "source_bytes": 751651663,
+      "window_bytes": 4194304,
+      "window_starts": [
+        0,
+        149491471,
+        298982943,
+        448474415,
+        597965887,
+        747457359
+      ],
+      "candidate_records": 4249,
+      "recognized_valid_keys": 3517,
+      "selected": 600,
+      "excluded_files": {
+        "elephant.ndjson": "e2a3ee3f7f655d747bedaa7df0426eda22b92a904724d01058a59b53ebf3d208",
+        "followup-elephant.ndjson": "45b91df029db6ae6d622866a0cb58a68787f031470a7c430bd9add64a67a1ef3",
+        "waiting-elephant.ndjson": "0af1f9571885b455ea9799172d9ee5861e5a4e21f3a0b580933500f16d84c408",
+        "scale-elephant.ndjson": "a29aae3dc08ed774fb0a3669cb5fa637749751b0b6511581785a2ca5475b7034"
+      },
+      "sha256": "d33eb9823d666dade5c678321c18aa0df720845eb12427a999932ce093ccfef5"
+    },
+    {
+      "word": "fish",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/fish.ndjson",
+      "generation": "1495085516832741",
+      "source_bytes": 380996059,
+      "window_bytes": 4194304,
+      "window_starts": [
+        0,
+        75360351,
+        150720702,
+        226081053,
+        301441404,
+        376801755
+      ],
+      "candidate_records": 8877,
+      "recognized_valid_keys": 8355,
+      "selected": 600,
+      "excluded_files": {
+        "fish.ndjson": "8f42ce73a8f0d10f28e745551c89a2eea6030f282e291775c42fa010161cb9b6",
+        "followup-fish.ndjson": "6abc5fdbe7b1075dd71966510320d17feee2da7a81a7aa32eb065c1334e65c6d",
+        "waiting-fish.ndjson": "4a870475069346b70653748cca8f7a6f6a4c65694475e92a5e673a3b0931ef5a",
+        "scale-fish.ndjson": "e67e5366f69a17358018f6db27f0c923f2b96271a223e16dd78a2d8a2e7726c4"
+      },
+      "sha256": "11f14866c1eba0f4da43485e2d291ffc64daace3fb9dc68f35987ef1e0485809"
+    },
+    {
+      "word": "panda",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/panda.ndjson",
+      "generation": "1495085657397285",
+      "source_bytes": 638302059,
+      "window_bytes": 4194304,
+      "window_starts": [
+        0,
+        126821551,
+        253643102,
+        380464653,
+        507286204,
+        634107755
+      ],
+      "candidate_records": 4437,
+      "recognized_valid_keys": 3734,
+      "selected": 600,
+      "excluded_files": {
+        "panda.ndjson": "ce2022bbcac95e17d8eb7201f5cd63d332ed8f13ea90605da8ea0218a587621c",
+        "followup-panda.ndjson": "8f2a4898637957260544e18d36d7289977b3715521f09908e1785f4da58c5260",
+        "waiting-panda.ndjson": "314683131048e257bfb7da514bb26f5ac67f69ee6a05b22538b482f6665b3f36",
+        "scale-panda.ndjson": "93ad7d137291de940a47a8f7c970245aca7a02a02e59ff2e5403ebfa82bbfd9f"
+      },
+      "sha256": "88943d39f1ade4310d68eb484a723aa45b5aae96953a63f27a4aaeed6fbc8aaa"
+    },
+    {
+      "word": "rabbit",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/rabbit.ndjson",
+      "generation": "1495085698370947",
+      "source_bytes": 718623273,
+      "window_bytes": 4194304,
+      "window_starts": [
+        0,
+        142885793,
+        285771587,
+        428657381,
+        571543175,
+        714428969
+      ],
+      "candidate_records": 5544,
+      "recognized_valid_keys": 4774,
+      "selected": 600,
+      "excluded_files": {
+        "rabbit.ndjson": "06ca22d10b587dc982c8adb39a520cd4197df291b4faec05959fdef8e2f48d55",
+        "followup-rabbit.ndjson": "bf85054327eab6ed7f207394b79975df8dd44f4fc4676aa9d2e8ade31b4426b2",
+        "waiting-rabbit.ndjson": "d689b71c088fb397ba3883df304330c5cc8519ac4eddb167ff6ed6824a1e34cd",
+        "scale-rabbit.ndjson": "6a5fe1c14ea129761a407ff86958dba03a98085b9bc4c33781a66d94a978ffc8"
+      },
+      "sha256": "e55d3b88331a1a45009ab2829fc3fb31e7dfd13c888cf276aa477d773a0a0921"
+    }
+  ],
+  "prior_ids": 121000,
+  "new_ids": 6000,
+  "raster_sha256": "89a925b35f84373286eec2784e7bd162c9ba4f5a6fa74038be7ca47f00bb8aea"
+}

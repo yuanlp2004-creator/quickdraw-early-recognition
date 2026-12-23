@@ -1,0 +1,15 @@
+{
+  "accuracy": {
+    "joint": 0.5193333333333333,
+    "original": 0.5045,
+    "head": 0.517
+  },
+  "n": 6000,
+  "visual_parameters": 196608,
+  "sha256": {
+    "first_predictions.npz": "da6f6a9328e71c1dc7895ef4b03b871febb9ef9ac84cd3b0a3bcd599e59b13dd",
+    "protocol.json": "0c822d1df84d143f66d3e2cb92c24bfbc114a1794690515cfafcdff8e36ccee4",
+    "head.pt": "67d9a46121dc121c54f512cbd812568e309b168931ddfdc729ca23371d72da74",
+    "joint.pt": "a82fcc3ae5aadd6d8b203feb779a4b655ec6b7261d6536870cca8cd8c93dc4ed"
+  }
+}

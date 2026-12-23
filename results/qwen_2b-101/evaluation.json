@@ -1,0 +1,112 @@
+{
+  "final_test_drawings": 10000,
+  "policy": {
+    "config": {
+      "method": "waiting-v1",
+      "predictions": "63e6bad23126eaa900ac8d9e8fbbfe29379ec09925469edc5d82573e06fa5363",
+      "sklearn": "1.8.0",
+      "python": "3.11.9",
+      "regressor": {
+        "max_iter": 125,
+        "max_leaf_nodes": 19,
+        "min_samples_leaf": 95,
+        "learning_rate": 0.055,
+        "l2_regularization": 5.0,
+        "early_stopping": false,
+        "random_state": 7801
+      },
+      "budgets": [
+        15,
+        18,
+        21
+      ]
+    },
+    "selections": {
+      "15": {
+        "uniform": 0.98,
+        "validation_limit": 0.143,
+        "feasible_at_budget": true,
+        "adaptive": [
+          0.98,
+          0.98,
+          0.98,
+          0.98
+        ],
+        "current_risk": [
+          0.72,
+          0.78,
+          0.82,
+          0.44
+        ],
+        "waiting_value": {
+          "cost": 0.055,
+          "band": 0.0125
+        }
+      },
+      "18": {
+        "uniform": 0.92,
+        "validation_limit": 0.179,
+        "feasible_at_budget": true,
+        "adaptive": [
+          0.92,
+          0.96,
+          0.88,
+          0.66
+        ],
+        "current_risk": [
+          0.68,
+          0.52,
+          0.62,
+          0.38
+        ],
+        "waiting_value": {
+          "cost": 0.0825,
+          "band": 0.025
+        }
+      },
+      "21": {
+        "uniform": 0.86,
+        "validation_limit": 0.2005,
+        "feasible_at_budget": true,
+        "adaptive": [
+          0.9,
+          0.96,
+          0.64,
+          0.8
+        ],
+        "current_risk": [
+          0.52,
+          0.52,
+          0.6,
+          0.36
+        ],
+        "waiting_value": {
+          "cost": 0.105,
+          "band": 0.025
+        }
+      }
+    },
+    "model_sha256": "7389ad1f76d58d7f236a26f2196b710dcb05a42a5f668ae8b2b09f2b46f4072b"
+  },
+  "single_prefix_latency": {
+    "qwen_2b": {
+      "n": 80,
+      "median_ms": 109.63055002503097,
+      "p90_ms": 116.81726001261268
+    },
+    "scale_wide": {
+      "n": 80,
+      "median_ms": 1.9409500091569498,
+      "p90_ms": 2.4186899943742906
+    }
+  },
+  "predictions_sha256": "00c54547a5469c1a3b9f659f35381612c049e62621dc9908fc5ee948fe0cc8a6",
+  "results_sha256": {
+    "prefix_metrics.csv": "94905ca1dac28837ae852655d0c4edc28eeee8d3c14463f8a40cb28cbe28b600",
+    "policies.csv": "973c9d1316143e1364c93cddebda9c9a25bb87108928764ac75718486d1917c5",
+    "policy_intervals.csv": "8609c84a11424708e7dfcdd9349cc6d47a9a66d0a4238da47f604f4025248030",
+    "decisions.csv": "47069a758e9e5df2fe6de0c47a3a8569a5704d18bc782a56b66df19ac639579d",
+    "comparison_intervals.csv": "2328e35e7fb9cd0dbc74f801473175aeded1ac85cdcb5a4bcd2d582e38f3011c",
+    "prefix_comparison.csv": "8e98bebf2d7504cdafc380d5a268aa12c049247e107ff45434fe1406f187d22c"
+  }
+}

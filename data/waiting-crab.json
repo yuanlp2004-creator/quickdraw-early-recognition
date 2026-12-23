@@ -1,0 +1,29 @@
+{
+  "word": "crab",
+  "url": "https://storage.googleapis.com/quickdraw_dataset/full/raw/crab.ndjson",
+  "generation": "1495085573906252",
+  "source_bytes": 658830500,
+  "window_bytes": 4194304,
+  "window_starts": [
+    0,
+    59512381,
+    119024762,
+    178537144,
+    238049525,
+    297561907,
+    357074288,
+    416586670,
+    476099051,
+    535611433,
+    595123814,
+    654636196
+  ],
+  "candidate_records": 9628,
+  "recognized_valid_keys": 8027,
+  "excluded_files": {
+    "crab.ndjson": "d8dfe62507333cecc84c94294eeafd3b69fd1bad4ed01aac7bdef7097aeea322",
+    "followup-crab.ndjson": "b276a5594486c613d7e76e7250d7cc04dae3f2364dd370bc9a8ed6c6713a94a9"
+  },
+  "selected": 2000,
+  "sha256": "05280c86cb603e7dc04630e0c269d59c6e8fcf0cf203f0ef183ed1402ff00268"
+}

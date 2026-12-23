@@ -1,0 +1,14 @@
+﻿model,seed,drawings,epochs,batch,updates,trainable,seconds,peak_allocated_mib,scope,source
+scale_cnn,101,80000,24,256,22512,226770,161.89155920001213,,train_with_validation_and_export,results/scale_cnn-101/run.json
+scale_cnn,202,80000,24,256,22512,226770,160.83154029998695,,train_with_validation_and_export,results/scale_cnn-202/run.json
+scale_cnn,303,80000,24,256,22512,226770,159.198181499989,,train_with_validation_and_export,results/scale_cnn-303/run.json
+scale_wide,101,80000,24,256,22512,953706,208.41679909999948,,train_with_validation_and_export,results/scale_wide-101/run.json
+scale_wide,202,80000,24,256,22512,953706,207.21345889999066,,train_with_validation_and_export,results/scale_wide-202/run.json
+scale_wide,303,80000,24,256,22512,953706,207.09447679997538,,train_with_validation_and_export,results/scale_wide-303/run.json
+vit_matched,101,80000,24,256,22512,947050,275.4235652000061,,train_with_validation_and_export,results/vit_matched-101/run.json
+vit_matched,202,80000,24,256,22512,947050,297.33506109999144,,train_with_validation_and_export,results/vit_matched-202/run.json
+vit_matched,303,80000,24,256,22512,947050,298.42868199999793,,train_with_validation_and_export,results/vit_matched-303/run.json
+vit_tiny,101,80000,24,256,22512,5360074,651.4559247000143,,train_with_validation_and_export,results/vit_tiny-101/run.json
+qwen_2b,101,80000,1,2,40000,7835658,11140.157349900022,5828.48095703125,adaptation_excluding_validation_and_pauses,results/qwen_2b-101/run.json
+head,101,4000,1,2,2000,20490,261.4401726000069,4310.3779296875,additional_first_stroke_training,results/first_qwen-101/progress.jsonl
+joint,101,4000,1,2,2000,217098,547.8448617999966,5498.90234375,additional_first_stroke_training,results/first_qwen-101/progress.jsonl

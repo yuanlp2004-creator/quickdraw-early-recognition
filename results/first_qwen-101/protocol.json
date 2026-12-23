@@ -1,0 +1,28 @@
+{
+  "seed": 101,
+  "stage": 1,
+  "per_class": 400,
+  "batch": 2,
+  "order_sha256": "c89d42db796b68a39f99b7c4902f1c62caa8f67ca5d2f967c2c586be27efb86c",
+  "train_sha256": "2437969e7a76b244094ee48a83bed3c5d45e88e63cc6ac49f5700b944a8a9e97",
+  "first_sha256": "89a925b35f84373286eec2784e7bd162c9ba4f5a6fa74038be7ca47f00bb8aea",
+  "original_sha256": "9389ad373c5b4b97ab0b152584038f501771682b2e9c1cfd8a20ed08f3873d8b",
+  "blocks": [
+    20,
+    21,
+    22,
+    23
+  ],
+  "projections": [
+    "qkv",
+    "proj"
+  ],
+  "rank": 8,
+  "alpha": 16,
+  "steps": 2000,
+  "lr_peak": 0.0001,
+  "lr_min": 1e-05,
+  "warmup": 100,
+  "selection": "fixed last step in both arms",
+  "implementation": 1
+}

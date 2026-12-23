@@ -1,0 +1,110 @@
+{
+  "device": "NVIDIA GeForce RTX 5060",
+  "model": "Qwen3.5-2B",
+  "system": "Windows-10-10.0.26300-SP0",
+  "torch": "2.9.1+cu128",
+  "transformers": "5.27.1",
+  "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "precision": "FP16 backbone, FP32 head/adapters with PEFT default adapter dtype",
+  "attention_backend": "PyTorch SDPA; Transformers remote kernels disabled",
+  "delta_attention": "PyTorch reference",
+  "vision_patch_projection": "linear",
+  "vision_patch_comparison": {
+    "prefixes": 2,
+    "max_abs_difference": 0.0078125,
+    "relative_l2": 0.0002530996280256659
+  },
+  "local_fla_version": null,
+  "gradient_checkpointing": false,
+  "input_resolution": [
+    224,
+    224
+  ],
+  "trainable_parameters": 7835658,
+  "lora_rank": 8,
+  "train_step": "PIL resize + processor + transfer + forward + cross entropy + backward + fused AdamW",
+  "initial_free_mib": 7031.0,
+  "device_total_mib": 8123.75,
+  "loaded_model_mib": 4237.078125,
+  "free_before_training_mib": 2719.0,
+  "weights_load_seconds": 13.590040699986275,
+  "single_prefix_inference_median_ms": null,
+  "single_prefix_inference_p90_ms": null,
+  "runs": [
+    {
+      "batch_size": 1,
+      "status": "ok",
+      "steps": 20,
+      "warmup": 4,
+      "warmup_seconds": 1.5636922999983653,
+      "tokens_per_prefix": 111,
+      "samples_per_second": 3.5186846199778445,
+      "median_step_ms": 284.7261499846354,
+      "p90_step_ms": 294.93578000110574,
+      "peak_allocated_mib": 5059.7421875,
+      "peak_reserved_mib": 5132.0,
+      "free_after_mib": 1059.06640625,
+      "device_total_mib": 8123.75,
+      "loss_range": [
+        0.3988398015499115,
+        10.904807090759277
+      ],
+      "phase_medians_ms": {
+        "preprocess_and_transfer_ms": 2.76319999829866,
+        "forward_ms": 132.34969999757595,
+        "backward_ms": 142.39370002178475,
+        "optimizer_ms": 3.939899994293228
+      }
+    },
+    {
+      "batch_size": 2,
+      "status": "ok",
+      "steps": 20,
+      "warmup": 4,
+      "warmup_seconds": 1.572390399989672,
+      "tokens_per_prefix": 111,
+      "samples_per_second": 7.141443009603458,
+      "median_step_ms": 277.70805000909604,
+      "p90_step_ms": 297.1225500048604,
+      "peak_allocated_mib": 5838.51123046875,
+      "peak_reserved_mib": 5904.0,
+      "free_after_mib": 375.19140625,
+      "device_total_mib": 8123.75,
+      "loss_range": [
+        1.2566295862197876,
+        5.9913740158081055
+      ],
+      "phase_medians_ms": {
+        "preprocess_and_transfer_ms": 4.526099975919351,
+        "forward_ms": 131.67520001297817,
+        "backward_ms": 135.19800000358373,
+        "optimizer_ms": 3.926700010197237
+      }
+    },
+    {
+      "batch_size": 4,
+      "status": "ok",
+      "steps": 20,
+      "warmup": 4,
+      "warmup_seconds": 8.901197599974694,
+      "tokens_per_prefix": 111,
+      "samples_per_second": 1.230413758555477,
+      "median_step_ms": 2414.8883000016212,
+      "p90_step_ms": 6860.255839995811,
+      "peak_allocated_mib": 7287.494140625,
+      "peak_reserved_mib": 7562.0,
+      "free_after_mib": 0.0,
+      "device_total_mib": 8123.75,
+      "loss_range": [
+        1.5739245414733887,
+        3.863358974456787
+      ],
+      "phase_medians_ms": {
+        "preprocess_and_transfer_ms": 7.39909999538213,
+        "forward_ms": 1430.1187999953981,
+        "backward_ms": 1723.1057999888435,
+        "optimizer_ms": 4.485699988435954
+      }
+    }
+  ]
+}
